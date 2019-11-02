@@ -1,5 +1,5 @@
 # Welcome to the Screenly OSE Monitor wiki!
-<img align="right" title="image1" alt="image1" src="https://github.com/didiatworkz/screenly-ose-monitor/raw/master/.github/IMAGES/image1.png">
+<img align="right" title="image1" alt="image1" width="50%" src="https://github.com/didiatworkz/screenly-ose-monitor/raw/master/.github/IMAGES/image1.png">
 
 Screenly OSE Monitoring is a web interface that allows you to manage and control different Screenly OSE players from one central point.
 
