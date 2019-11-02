@@ -1,5 +1,3 @@
-# What is Screenly OSE Monitoring
-
 ## Problem
 With Screenly OSE you can turn Raspberry Pis into a digital signage solutions.
 The only problem is that you have to manage each player individually and therefore have no good control over the devices.
