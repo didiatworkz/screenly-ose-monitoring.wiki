@@ -1,4 +1,4 @@
-# How to install Screenly OSE Monitoring
+## How to install Screenly OSE Monitoring?
 Monitoring can be installed as a stand-alone version on a Raspberry Pi or in parallel on a Raspberry Pi with a Screenly OSE Player installed.
 
 ## Requirements
