@@ -7,8 +7,6 @@ Goto `/etc/nginx/sites-enabled/monitoring.conf`
 Step 2:
 Replace the config with:
 
-Step 3:
-Edit the Portnumber by `listen XXXX;`
 ```
 server {
 
@@ -30,3 +28,6 @@ server {
 
 
 ```
+
+Step 3:
+Edit the Portnumber by `listen XXXX;`
