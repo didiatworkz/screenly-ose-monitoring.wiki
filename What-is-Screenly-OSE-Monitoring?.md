@@ -10,4 +10,4 @@ The monitoring is installed on only one device and all other players are then ma
 Additionally there is the possibility to install an extension on the respective players, which makes it possible to send the current image of the HDMI output back to the web interface.
 This way you always have an overview of what the Screenly OSE players are currently displaying.
 
-<img align="center" title="image1" alt="image1" src="https://github.com/didiatworkz/screenly-ose-monitor/raw/master/.github/IMAGES/screens.png">
+<img align="center" title="image1" alt="image1" src="https://github.com/didiatworkz/screenly-ose-monitor/raw/master/.github/IMAGES/screens2.png">
