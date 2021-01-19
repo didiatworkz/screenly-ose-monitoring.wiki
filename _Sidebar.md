@@ -8,7 +8,11 @@
 
  [Installation of SOMA](Install-Screenly-OSE-Monitoring-Add-on-(SOMA))
 
-# Support		
+# Support	
+
+[First Steps](First-Steps)
+
+[How to add an asset](How-to-add-an-asset)
 
  [Change Port 9000 to XX](Change-Port-9000-to-XX)	
 
