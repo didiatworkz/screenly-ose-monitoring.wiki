@@ -4,7 +4,9 @@
 
  [What is Screenly OSE Monitoring?](What-is-Screenly-OSE-Monitoring%3F)
 
- [Installation](Installation)	
+ [Installation of SOMO](Installation-of-SOMO)
+
+ [Installation of SOMA](Install-Screenly-OSE-Monitoring-Add-on-(SOMA))
 
 # Support	
  [Known problems](Known-problems)	
