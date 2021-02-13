@@ -6,7 +6,7 @@
 
  [Installation of SOMO](Installation-of-SOMO)
 
- [Installation of SOMA](Install-Screenly-OSE-Monitoring-Add-on-(SOMA))
+ [Installation of SOMA](Install-Screenly-OSE-Monitoring-Addon-(SOMA) )
 
 # Support	
 
