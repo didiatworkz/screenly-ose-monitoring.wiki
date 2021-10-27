@@ -18,4 +18,5 @@
 
 ## Tech Support
 
-[Error 2020](Error:-2020)
+
+[Error 2020](Error-2020)
