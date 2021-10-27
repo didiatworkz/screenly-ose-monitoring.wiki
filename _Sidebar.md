@@ -8,11 +8,14 @@
 
  [Installation of SOMA](Install-Screenly-OSE-Monitoring-Addon-(SOMA) )
 
-# Support	
+# Support
 
 [First Steps](First-Steps)
 
 [How to add an asset](How-to-add-an-asset)
 
- [Change Port 9000 to XX](Change-Port-9000-to-XX)	
+[Change Port 9000 to XX](Change-Port-9000-to-XX)	
 
+## Tech Support
+
+[Error 2020](Error:-2020---Database-not-found)
