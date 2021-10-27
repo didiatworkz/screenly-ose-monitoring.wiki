@@ -1,9 +1,9 @@
 # Error 2020
 ## Problem
-Upgrade SOMO and try to backup the old database
+Upgrade SOMO and try to back up the old database
 
 ## Solution
-You need to backup the file manually.
+You need to back up the file manually.
 Check the installation path:
 `/var/www/html/monitor`
 
@@ -13,4 +13,4 @@ If you can't find any file, you don't have any existing database.
 To continue with the upgrade, remove the folder `/var/www/html/monitor`
 
 ### Additional help
-[Open a issue](https://github.com/didiatworkz/screenly-ose-monitoring/issues/new?assignees=didiatworkz&labels=question&template=help.md&title=Error%202020)
+[Open an issue](https://github.com/didiatworkz/screenly-ose-monitoring/issues/new?assignees=didiatworkz&labels=question&template=help.md&title=Error%202020)
