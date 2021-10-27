@@ -1,4 +1,5 @@
-# Error 2020
+# Error 2020 - Database not found
+
 ## Problem
 Upgrade SOMO and try to back up the old database
 
