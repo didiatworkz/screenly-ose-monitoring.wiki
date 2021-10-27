@@ -18,4 +18,4 @@
 
 ## Tech Support
 
-[Error 2020](Error:-2020-/-Database-not-found)
+[Error 2020](Error:-2020)
